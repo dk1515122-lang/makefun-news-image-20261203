@@ -1,0 +1,53 @@
+{
+  "kicker": "WORLD NEWS IN ONE IMAGE",
+  "weekday": "THURSDAY",
+  "dateline": "3 DECEMBER 2026",
+  "lead": {
+    "tag": "UKRAINE WAR",
+    "icon": "burst",
+    "headline": "Russia strikes Kyiv shopping centre in deadly attack wave",
+    "sub": "Missiles and drones overwhelm air defences; civilians are killed in the capital"
+  },
+  "grid": [
+    {
+      "tag": "US POLITICS",
+      "icon": "document",
+      "headline": "Senate votes unanimously to force release of Epstein files",
+      "sub": "The bill goes to Trump; states and victims could sue for the files"
+    },
+    {
+      "tag": "TECHNOLOGY",
+      "icon": "chip",
+      "headline": "Nvidia CEO: AI chips were smuggled into China",
+      "sub": "A bruising Senate hearing for Jensen Huang over China chip sales"
+    },
+    {
+      "tag": "CLIMATE",
+      "icon": "thermometer",
+      "headline": "El Niño is the strongest since records began in 1950",
+      "sub": "UN weather agency warns of more floods and extreme heat worldwide"
+    },
+    {
+      "tag": "MARKETS",
+      "icon": "coin",
+      "headline": "Bitcoin plunges 14% to a two-year low",
+      "sub": "Crypto market value falls below $2 trillion on AI encryption fears"
+    }
+  ],
+  "wide": {
+    "tag": "INDIA",
+    "icon": "dome",
+    "headline": "India clears Modi bills to expand Parliament and redraw seats",
+    "sub": "Landmark delimitation reform reshapes the electoral map, among the biggest in decades"
+  },
+  "ticker": {
+    "label": "ALSO THURSDAY",
+    "items": [
+      "100+ dead in migrant boat tragedy off Mauritania",
+      "Hezbollah supporters block roads in Beirut",
+      "Canada abandons its 2030 climate target",
+      "US Supreme Court weighs bans on assault-style rifles"
+    ]
+  },
+  "footer": "As reported by Reuters, BBC, AP and AFP on 3 December 2026"
+}
